@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Train Station Homepage",
+  "version": "1.0.0",
+  "description": "A modern homepage with time, weather, and beautiful train station backgrounds",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "geolocation"
+  ],
+  "host_permissions": [
+    "https://api.unsplash.com/*",
+    "https://api.openweathermap.org/*",
+    "https://wttr.in/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
